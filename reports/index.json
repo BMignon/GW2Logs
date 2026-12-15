@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261214-202849-o1x1",
+      "title": "Dantes Infernö",
+      "commanders": [
+        "Dantes Infernö"
+      ],
+      "guild": {
+        "id": "BFF22E17-C2DC-435B-BCEE-0204496FD486",
+        "name": "Eye Of Tyria",
+        "tag": "EYE"
+      },
+      "dateStart": "2026-12-15T02:28:49.000Z",
+      "dateEnd": "2026-12-15T03:44:26.931Z",
+      "dateLabel": "12/14/2026, 8:28:49 PM - 12/14/2026, 9:44:26 PM",
+      "url": "https://bmignon.github.io/GW2Logs/?report=20261214-202849-o1x1",
+      "publishedBy": "BMignon",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 20,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 26,
+        "avgEnemySize": 42
+      }
+    },
+    {
       "id": "20261214-202849-e43e",
       "title": "Dantes Infernö",
       "commanders": [
