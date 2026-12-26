@@ -5,9 +5,43 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.36.0"
+    "version": "3.37.0"
   },
   "entries": [
+    {
+      "id": "20261225-201046-z289",
+      "title": "L E O N Í D A S",
+      "commanders": [
+        "L E O N Í D A S"
+      ],
+      "guild": {
+        "id": "BFF22E17-C2DC-435B-BCEE-0204496FD486",
+        "name": "Eye Of Tyria",
+        "tag": "EYE"
+      },
+      "dateStart": "2026-12-26T02:10:46.000Z",
+      "dateEnd": "2026-12-26T03:39:45.429Z",
+      "dateLabel": "12/25/2026, 8:10:46 PM - 12/25/2026, 9:39:45 PM",
+      "url": "https://bmignon.github.io/GW2Logs/?report=20261225-201046-z289",
+      "publishedBy": "BMignon",
+      "summary": {
+        "borderlandsPct": 0.17647058823529413,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 28,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 6,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 30,
+        "avgEnemySize": 56
+      }
+    },
     {
       "id": "20261223-210807-mx1a",
       "title": "Dantes Ínferno",
